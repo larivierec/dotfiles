@@ -5,7 +5,7 @@ nodejs = '26'
 python = "3.15.2"
 rust = "1.100.0"
 terraform = "1.17.2"
-kubectl = "1.37.2"
+kubectl = "1.37.3"
 kubectx = "latest"
 kubens = "latest"
 minikube = "latest"
@@ -14,8 +14,8 @@ helmfile = "latest"
 flux2 = "latest"
 k9s = "latest"
 "github:mitsuhiko/minijinja" = "latest"
-"github:mirceanton/talstomize" = { version = "v1.0.4", bin = "talstomize", asset_pattern = "talstomize_darwin_arm64.tar.gz" }
 "github:siderolabs/talos"= { version = "1.14.7", bin = "talosctl", asset_pattern = "talosctl-darwin-arm64" }
+"github:mirceanton/talstomize" = { version = "v1.0.5", bin = "talstomize", asset_pattern = "talstomize_darwin_arm64.tar.gz" }
 "github:score-spec/score-compose" = "latest"
 "github:score-spec/score-k8s" = "latest"
 "github:home-operations/flate" = "latest"
