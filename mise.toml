@@ -2,7 +2,7 @@
 
 go = "1.27.5"
 nodejs = '26'
-python = "3.15.2"
+python = "3.15.3"
 rust = "1.100.1"
 terraform = "1.17.3"
 kubectl = "1.37.4"
